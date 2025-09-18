@@ -2,9 +2,9 @@
 
 Aplikasi desktop sederhana untuk menghitung durasi hari kalender dan hari kerja antara dua tanggal.
 
-## 📄 Deskripsi Proyek
-
 ![1758168408717](image/README/1758168408717.png)
+
+## 📄 Deskripsi Proyek
 
 Proyek ini adalah sebuah kalkulator yang dibuat dengan Python dan pustaka `Tkinter` serta `tkcalendar`. Tujuan utamanya adalah menyediakan antarmuka yang mudah digunakan untuk menghitung durasi:
 
